@@ -16,6 +16,12 @@ real gap is narrower: nobody ever taught the alphabet before asking for essays.
 
 This project teaches the alphabet first.
 
+## Lessons (the actual learning path, start here)
+
+1. [Variables & equations](lessons/01-variables.md) — what a letter is actually
+   doing, and why `f(x)` is just your own "black box, in/out" idea with a
+   math name
+
 ## Entries
 
 ### √ — the radical sign (square root)
